@@ -1,10 +1,10 @@
 # Garraf Digital
 
-> Servei a Rambla d'Arnau de Vilanova, 66, Vilanova i la Geltrú. Garraf Digital, amb atenció directa i telèfon de contacte.
+> Servei a Rambla d'Arnau de Vilanova, 66, , Vilanova i la Geltrú. Garraf Digital, amb atenció directa i telèfon de contacte.
 
 Servei · Vilanova i la Geltrú.
 
-Garraf Digital és servei a Rambla d'Arnau de Vilanova, 66, a Vilanova i la Geltrú.
+Garraf Digital és servei a Rambla d'Arnau de Vilanova, 66, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://garrafdigital.vilanovailageltru.info/) — default
-- [Español](https://garrafdigital.vilanovailageltru.info/es/)
-- [English](https://garrafdigital.vilanovailageltru.info/en/)
+- [Català](https://garraf-digital.vilanovailageltru.info/) — default
+- [Español](https://garraf-digital.vilanovailageltru.info/es/)
+- [English](https://garraf-digital.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://garrafdigital.vilanovailageltru.info
-- Sitemap: https://garrafdigital.vilanovailageltru.info/sitemap.xml
+- Home: https://garraf-digital.vilanovailageltru.info
+- Sitemap: https://garraf-digital.vilanovailageltru.info/sitemap.xml
